@@ -4,7 +4,7 @@ import { BrowserRouter, Routes, Route, Link, Navigate } from "react-router-dom";
 import Register from "./pages/Register";
 import Users from "./pages/Users";
 import EditUser from "./pages/EditUser";
-import ViewUser from "./pages/ViewUser";
+import ViewUser from "./pages/ViewUser.jsx";
 
 function App() {
     return (
