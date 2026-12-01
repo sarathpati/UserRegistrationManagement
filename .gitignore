@@ -1,0 +1,25 @@
+
+# Dependencies
+backend/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Uploaded user files
+backend/uploads/
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+.vscode/
+
+
+.idea/
